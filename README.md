@@ -47,3 +47,19 @@
 git clone [https://github.com/您的用户名/PSTools-Ultimate-GUI-Console.git](https://github.com/您的用户名/PSTools-Ultimate-GUI-Console.git)
 cd PSTools-Ultimate-GUI-Console
 pip install tkinterdnd2 pyinstaller
+
+2. 放置微软内核文件
+请前往微软官网下载最新的 PSTools 套件，并将解压出来的 .exe 文件（如 psexec.exe, psexec64.exe 等）直接放置在项目根目录下（与您的 pt.py 保持同级）。
+
+3. 运行程序
+Bash
+python pt.py
+📦 独立单文件打包部署指南 (Standalone EXE)
+如果您需要将此项目打包成一个完全不依赖 Python 环境、内嵌全部 PSTools 内核、丢到任何服务器上都能双击即用的独立 .exe 文件，请直接在项目根目录下运行以下 PyInstaller 指令：
+
+Bash
+pyinstaller --onefile --windowed --name "PSTools_Ultimate_Console" --collect-all tkinterdnd2 --add-data "*.exe;." pt.py
+打包完成后，前往生成的 dist/ 文件夹中即可获取属于您的 PSTools_Ultimate_Console.exe 终极单文件程序。
+
+⚖️ 开源协议
+本项目基于 MIT License 协议开源。请注意：本控制台调用的底层 PSTools 核心组件版权归微软公司（Microsoft Sysinternals）所有，使用时需遵循微软官方的软件授权条款。
