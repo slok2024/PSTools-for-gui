@@ -1,3 +1,6 @@
+<img width="1282" height="934" alt="image" src="https://github.com/user-attachments/assets/3fca4f9f-50d8-4eb7-a767-e0f8f55bb601" />
+
+
 # PSTools Ultimate GUI Console (PSTools 终极运维与取证全参数控制台)
 
 [![Platform](https://img.shields.io/badge/Platform-Windows-blue.svg)](https://microsoft.com)
@@ -42,7 +45,7 @@
 
 ## 🚀 快速开始与环境准备
 
-### 1. 克隆仓库 & 安装依赖
+1. 克隆仓库 & 安装依赖
 ```bash
 git clone [https://github.com/您的用户名/PSTools-Ultimate-GUI-Console.git](https://github.com/您的用户名/PSTools-Ultimate-GUI-Console.git)
 cd PSTools-Ultimate-GUI-Console
